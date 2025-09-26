@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Denise DeTommaso - Career Ownership Coach | Transform Your Career</title>
+    <meta name="description" content="Career Ownership Coach helping people achieve personal greatness through career transition and business ownership opportunities. Discover your path to financial freedom with The Entrepreneur's Source." />
+    <meta name="keywords" content="career coach, executive coaching, career transformation, professional development, career strategy" />
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Denise DeTommaso - Career Ownership Coach" />
+    <meta property="og:description" content="Transform your career with expert coaching. Break through barriers and design a fulfilling professional life." />
+    <meta property="og:type" content="website" />
+    
+    <!-- Preconnect to external domains for performance -->
+    <link rel="preconnect" href="https://images.pexels.com" />
+    
+    <!-- Favicon -->
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  </head>
+  <body>
+    <div id="root"></div>
+    
+    <!-- AI Chatbot Container -->
+    <div style="width: 0; height: 0; position: fixed; left: 20px; bottom: 20px; z-index: 1000;" id="VG_OVERLAY_CONTAINER">
+        <!-- Here is where CONVOCORE renders the widget. -->
+        <!-- Set render to 'full-width' then adjust the width and height to 500px (for example) to render the chatbot itself without the popup. -->
+    </div>
+
+    <!-- Remove 'defer' if you want widget to load faster (Will affect website loading) -->
+    <script defer>
+        (function() {
+            window.VG_CONFIG = {
+                ID: "MyEIqILjsISai6XvAXQQ", // YOUR AGENT ID
+                region: 'na', // YOUR ACCOUNT REGION 
+                render: 'bottom-left', // can be 'full-width' or 'bottom-left' or 'bottom-right'
+                // modalMode: true, // Set this to 'true' to open the widget in modal mode
+                stylesheets: [
+                    // Base CONVOCORE CSS
+                    "https://vg-bunny-cdn.b-cdn.net/vg_live_build/styles.css",
+                    // Add your custom css stylesheets, Can also add relative URL ('/public/your-file.css)
+                ],
+                // THIS IS SUPPOSED TO BE CHANGED OR REMOVED.
+                // user: {
+                //     name: 'John Doe', // User's name
+                //     email: 'johndoe@gmail.com', // User's email
+                //     phone: '+1234567890', // User's phone number
+                // }
+                // Optional user data -- end
+                // **
+                // userID: 'USER_ID', // If you want to use your own user_id
+                // autostart: true, // Whether to autostart the chatbot with the proactive message
+                position: {
+                    bottom: '20px',
+                    left: '20px'
+                }
+            }
+            var VG_SCRIPT = document.createElement("script");
+            VG_SCRIPT.src = "https://vg-bunny-cdn.b-cdn.net/vg_live_build/vg_bundle.js";
+            VG_SCRIPT.defer = true; // Remove 'defer' if you want widget to load faster (Will affect website loading)
+            document.body.appendChild(VG_SCRIPT);
+        })()
+    </script>
+    
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
